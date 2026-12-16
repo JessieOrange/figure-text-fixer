@@ -1,0 +1,10 @@
+{
+  "label_id": "L1",
+  "position": "图上位置说明",
+  "font_size": 12,
+  "font_family": "Arial 或 中文 CJK 字体（按输入字体要求）",
+  "max_chars_per_line": 20,
+  "allow_wrap": true,
+  "avoid_overlap_with": ["对象X", "标签L2"],
+  "note": "排版规格：长标签换行、字号与行长匹配、位置避让图形与其他文字。"
+}
