@@ -1,0 +1,16 @@
+{
+  "case_id": "string",
+  "output_language": "zh | en | bilingual",
+  "labels": [
+    {
+      "label_id": "L1",
+      "object": "对象/位置说明",
+      "original": "原始文字（含错误）",
+      "corrected": "按输出语言的准确文字（逐字来自输入）",
+      "language": "zh | en",
+      "issues_fixed": ["spelling", "symbol", "unit"],
+      "source": "input (中英对照表/替换文字)"
+    }
+  ],
+  "note": "corrected 逐字来自输入，不自行翻译；bilingual 版本同标签可给 cn+en 两列。"
+}
